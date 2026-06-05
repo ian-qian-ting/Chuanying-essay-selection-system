@@ -1,0 +1,47 @@
+# 毕业论文导师双选系统 - 使用说明
+
+## 文件夹结构
+```
+H5论文导师双选系统/
+├── index.html      # H5主页面（用浏览器打开）
+├── server.js       # 腾讯文档同步服务（Node.js后端）
+├── css/
+│   └── style.css   # 样式文件
+├── js/
+│   ├── app.js      # 前端逻辑
+│   └── data.js     # 数据配置
+└── 启动说明.txt     # 本文件
+```
+
+## 使用步骤
+
+### 1. 启动同步服务（必须）
+在终端中运行：
+```bash
+cd ~/Desktop/QCLAW/H5论文导师双选系统
+node server.js
+```
+
+服务启动后会显示：
+```
+✅ 腾讯文档同步服务已启动
+📊 文档: https://docs.qq.com/sheet/DTnVDWHh1TnBTQUxz
+🔗 API: http://localhost:3000/api/sync-tencent-docs
+```
+
+### 2. 打开H5页面
+在浏览器中打开 `index.html` 文件
+
+### 3. 使用流程
+1. 填写学生信息（姓名、班级、学号）
+2. 从导师列表中选择最多3位意向导师
+3. 点击"提交志愿"按钮
+4. 数据自动同步到腾讯在线表格
+
+## 腾讯文档链接
+https://docs.qq.com/sheet/DTnVDWHh1TnBTQUxz
+
+## 注意事项
+- 使用前必须先启动 `server.js` 同步服务
+- 关闭终端时服务会停止，需要重新启动
+- 所有提交记录会同时保存在本地和腾讯文档

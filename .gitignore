@@ -1,0 +1,40 @@
+# 敏感文件
+*.backup-*
+server.js.backup-*
+.env
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# Node.js
+node_modules/
+package-lock.json
+npm-debug.log*
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+
+# Excel临时文件
+~$*
+.xlsx~
